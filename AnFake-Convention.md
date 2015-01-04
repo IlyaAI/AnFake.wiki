@@ -72,15 +72,15 @@ The "AnFake.settings.json": is an infrastructure settings file as described abov
 NuGet doesn't matter for AnFake functionality and provided here just for example.
 
 ### FAQs ###
-Q. Why AnFake binaries in source control?
+__Q__. Why AnFake binaries in source control?
 
-A. The main reason is to achieve "check-out and build" (i.e. without needs to install something on build agents).
+__A__. The main reason is to achieve "check-out and build" (i.e. without needs to install something on build agents).
 
 Actually this works on local machine too - if you set-up TFS workspace as described above manually then you need not any additional steps to build product/module with AnFake. Nevertheless AnFake provides more convenient way for managing TFS workspaces and so it's recommended to install AnFake locally.
 
-Q. Why special location for infrastructure settings?
+__Q__. Why special location for infrastructure settings?
 
-A. Let you have product with a 5 components and each component has at least 2 branches. If you hard-coded, for example, connection string directly in build.fsx then you have 10 occurrences of this string in 10 different locations.
+__A__. Let you have product with a 5 components and each component has at least 2 branches. If you hard-coded, for example, connection string directly in build.fsx then you have 10 occurrences of this string in 10 different locations.
 
 Now lets imagine you have migrated DB to another host server then you need to update connection string in 10 places...
 
