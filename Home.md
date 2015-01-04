@@ -1,3 +1,3 @@
 # AnFake = Another F# Make
 
-[[Getting Started|GettingStarted]]
+[[Getting Started|Getting-Started]]
