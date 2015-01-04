@@ -29,10 +29,10 @@ Supposing "\Projects" is your project's home. AnFake isn't a regular NuGet packa
 
 6. Create build definition based on AnFakeTemplate
 
-11. In Visual Studio open 'Team Explorer' pick Home > Builds > New Build Definition
-11. On Process tab click New
-11. Select AnFakeTemplate.xaml and click ok
-11. (TODO: set up other build parameters)
+   1. In Visual Studio open 'Team Explorer' pick Home > Builds > New Build Definition
+   1. On Process tab click New
+   1. Select AnFakeTemplate.xaml and click ok
+   1. (TODO: set up other build parameters)
 
 ### I need to work with solution which uses AnFake ###
 
