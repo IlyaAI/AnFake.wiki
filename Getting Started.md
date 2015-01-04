@@ -16,11 +16,20 @@ nuget install AnFake -o \Projects
 set PATH=%PATH%;\Projects\AnFake.x.y
    ```
    where x.y is AnFake version
+
 2. Install AnFakeTemplate.xaml
    ```
 anf-tf InstallTemplate "Tfs.Uri=https://my-tfs/collection"
    ```
-3. Open Visual Studio, review and check-in all pending changes under "AnFake.Install.x.y" workspace (where x.y is AnFake version)
+   where https://my-tfs/collection is you TFS connection URI
+
+3. Open Visual Studio, review and check-in all pending changes under "AnFake.Install.x.y" workspace (where x.y is AnFake version).
+
+   Pending changes will include:
+
+   * AnFakeTemplate.xaml -> $/BuildTemplates
+   * AnFake.Integration.Tfs2012.dll -> $/BuildTemplates/CustomActivities
+   * other AnFake binaries -> $/Infrastructure/AnFake/x.y
 
 4. Prepare product/module for AnFake usage
    ```
