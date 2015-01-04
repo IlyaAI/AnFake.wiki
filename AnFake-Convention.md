@@ -62,12 +62,13 @@ $/Infrastructure/AnFake/0.9: \Projects\ModuleA\dev\.AnFake
 $/Infrastructure/Settings/current/AnFake.settings.json: \Projects\ModuleA\dev\AnFake.settings.json
 $/Infrastructure/NuGet/2.8: \Projects\ModuleA\dev\.NuGet
 ```
-A few words about non-obvious files:
-* .workspace - TFS workspace definition file; contains all mappings as described above
-* build.fsx - build definition script on F# (or build.csx on C#)
-* AnFake.settings.json - infrastructure settings as described above
+These mappings are stored in ".workspace" file (but in a bit more convenient way) and AnFake can create/update TFS workspace using such file.
+
+The "AnFake.settings.json: is an infrastructure settings file as described above and build.fsx is a build definition script on F# (or build.csx on C#).
 
 ### FAQs ###
 Q. Why AnFake binaries in source control?
 
 Q. Why special location for infrastructure settings?
+
+[[Back To Getting Started|Getting-Started]]
