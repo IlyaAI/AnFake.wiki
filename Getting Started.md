@@ -21,15 +21,15 @@ set PATH=%PATH%;\Projects\AnFake.x.y
    ```
 anf-tf InstallTemplate "Tfs.Uri=https://my-tfs/collection"
    ```
-   where https://my-tfs/collection is you TFS connection URI
+   where _https://my-tfs/collection_ is you TFS connection URI
 
 3. Open Visual Studio, review and check-in all pending changes under "AnFake.Install.x.y" workspace (where x.y is AnFake version).
 
    Pending changes will include:
 
-   * AnFakeTemplate.xaml -> $/BuildTemplates
-   * AnFake.Integration.Tfs2012.dll -> $/BuildTemplates/CustomActivities
-   * other AnFake binaries -> $/Infrastructure/AnFake/x.y
+   * AnFakeTemplate.xaml -> $/TeamProject/BuildTemplates
+   * AnFake.Integration.Tfs2012.dll -> $/TeamProject/BuildTemplates/CustomActivities
+   * other AnFake binaries -> $/TeamProject/Infrastructure/AnFake/x.y
 
 4. Prepare product/module for AnFake usage
    ```
