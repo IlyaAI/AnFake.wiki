@@ -1,29 +1,32 @@
 ### Source Control Structure ###
 AnFake supposes you TFS source control organized with a following way:
 ```
-$/ProductA
-    /ModuleA
+$/TeamProject
+    /BuildTemplates
+        /CustomActivities
+    /ProductA
+        /ModuleA
+            /dev
+            /releases
+                /1.0.0
+        /ModuleB
+            /dev
+    /ProductB
         /dev
+        /features
+            /new-feature
         /releases
             /1.0.0
-    /ModuleB
-        /dev
-$/ProductB
-    /dev
-    /features
-        /new-feature
-    /releases
-        /1.0.0
-        /2.0.0
-$/Infrastructure
-    /NuGet
-        /2.8
-    /AnFake
-        /0.9
-    /Settings
-        /current
+            /2.0.0
+    /Infrastructure
+        /NuGet
+            /2.8
+        /AnFake
+            /0.9
+        /Settings
+            /current
 ```
-"$/Infrastructure/Settings" intended for configuration/settings files related to whole build infrastructure but not particular product/module. The examples of infrastructure settings are: URL of internal NuGet package server; NuGet access key for package publishing; DB connection string for report publishing and so on.
+"Infrastructure/Settings" intended for configuration/settings files related to whole build infrastructure but not particular product/module. The examples of infrastructure settings are: URL of internal NuGet package server; NuGet access key for package publishing; DB connection string for report publishing and so on.
 
 ### Local Structure ###
 Products and modules are supposed to be checked out locally as:
@@ -57,10 +60,10 @@ Take a closer look at local "\Projects\ModuleA\dev":
 ```
 Really, it is assembled from several source control folders with a help of TFS mappings:
 ```
-$/ProductA/ModuleA/dev: \Projects\ModuleA\dev
-$/Infrastructure/AnFake/0.9: \Projects\ModuleA\dev\.AnFake
-$/Infrastructure/Settings/current/AnFake.settings.json: \Projects\ModuleA\dev\AnFake.settings.json
-$/Infrastructure/NuGet/2.8: \Projects\ModuleA\dev\.NuGet
+$/TeamProject/ProductA/ModuleA/dev: \Projects\ModuleA\dev
+$/TeamProject/Infrastructure/AnFake/0.9: \Projects\ModuleA\dev\.AnFake
+$/TeamProject/Infrastructure/Settings/current/AnFake.settings.json: \Projects\ModuleA\dev\AnFake.settings.json
+$/TeamProject/Infrastructure/NuGet/2.8: \Projects\ModuleA\dev\.NuGet
 ```
 These mappings are stored in ".workspace" file (but in a bit more convenient way) and AnFake can create/update TFS workspace using such file.
 
