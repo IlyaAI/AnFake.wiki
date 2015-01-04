@@ -12,7 +12,7 @@ Pick an appropriate use-case:
 
     nuget install AnFake -o \Projects
 
-Supposing "\Projects" is your project's home. AnFake isn't a regular NuGet package so it should not be installed in some project/solution.
+   Supposing "\Projects" is your project's home. AnFake isn't a regular NuGet package so it should not be installed in some project/solution.
 
 2. Install AnFakeTemplate.xaml
 
@@ -23,6 +23,7 @@ Supposing "\Projects" is your project's home. AnFake isn't a regular NuGet packa
 4. Prepare solution for AnFake usage
 
     cd \Projects\...
+    
     anf-tf GetStarted
 
 5. Go back to Visual Studio and check-in changes under ??? workspace
