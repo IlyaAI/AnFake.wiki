@@ -1,1 +1,3 @@
-Welcome to the AnFake wiki!
+# AnFake = Another F# Make
+
+[[Getting Started|1.-Getting-Started]]
