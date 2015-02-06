@@ -1,4 +1,4 @@
-AnFake project inspired by FAKE (F# Make) and aimed to solve some conceptual problems which I faced when tried to use FAKE.
+AnFake project inspired by [FAKE](http://fsharp.github.io/FAKE) (F# Make) and aimed to solve some conceptual problems which I faced when tried to use FAKE.
 
 1. FAKE didn’t provide Team Foundation Server integration out of box.
 The story started when we (me and my colleagues) decided to use FAKE for customizing builds instead of awful Microsoft’s monster called ‘Build Process Template’. Unfortunately, FAKE knows nothing about TFS. Of course, we could invoke FAKE as external process but this approach didn’t give us desired results. We would like to see nice build summaries as TFS itself does. And also it was necessary to set some build properties from within build script – such as ‘Build Quality’ and ‘Build Status’ (we were interesting in ‘partially succeeded’ status). FAKE didn’t give us these features so I tried to extend it and found…
