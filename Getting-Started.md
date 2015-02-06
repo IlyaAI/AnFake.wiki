@@ -4,6 +4,6 @@ To make life simpler AnFake involves convention based approach. So before you co
  
 Then pick an appropriate use-case:
 
-1. [[I would like to try AnFake for a very first time|1.2.-I've-never-heard-about-AnFake-before]]
-1. [[I need to work with module which uses AnFake|1.3.-I-need-to-work-with-module-which-uses-AnFake]]
-1. [[I need to start using AnFake in my module (some other modules already use AnFake)|1.4.-I-need-to-start-using-AnFake-in-my-module]]
+1. [[I would like to try AnFake for a very first time|AnFake-initial-setup]]
+1. [[I need to work with solution which uses AnFake|Working-with-solution-which-uses-AnFake]]
+1. [[I need to start using AnFake in my module (some other modules already use AnFake)|Start-using-AnFake-in-solution]]
