@@ -25,4 +25,4 @@
 
 See also: 
 
-* [[Managing TFS workspaces with AnFake|1.6.-Managing-TFS-workspaces-with-AnFake]]
+* [[Managing TFS workspaces with AnFake]]
