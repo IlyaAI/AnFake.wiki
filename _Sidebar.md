@@ -4,4 +4,4 @@
 
 * [[AnFake Convention]]
 * [[AnFake Setup]]
-* [[Working with module which uses AnFake]]
+* [[Working with solution which uses AnFake]]
