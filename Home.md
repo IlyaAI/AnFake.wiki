@@ -1,8 +1,8 @@
 # AnFake = Another F# Make
 
 AnFake provides alternative to TFS build process templates. 
-Using AnFake you can define your build with F#/C# script instead of XAML. 
-Integration with TFS 2012 and 2013 is supported out-of-box.
+Using AnFake you can define your build steps with F# or C# script instead of XAML. 
+TFS 2012 and 2013 is supported out-of-box.
 
 ## How Is This Look Like?
 
