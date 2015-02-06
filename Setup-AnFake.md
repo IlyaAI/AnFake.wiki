@@ -1,4 +1,4 @@
-1. `nuget install AnFake -OutputDirectory C:\Projects -ExcludeVersion`
+1. TODO: unzip from here
 
 2. Check-in AnFakeTemplate.xaml
 
@@ -20,7 +20,3 @@
       After successful check-in you might remove this workspace and appropriate local folder.
 
 3. [[Start using AnFake in your product/module|1.4.-I-need-to-start-using-AnFake-in-my-module]]
-
-See also [[AnFake Convention|1.1.-AnFake-Convention]]
-
-Back to [[Getting Started|1.-Getting-Started]]
