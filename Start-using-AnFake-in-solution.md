@@ -42,7 +42,3 @@ C:\Projects\ModuleA\dev>anf Build
    5. Fill out other desired build definition parameters as you do normally.
 
    6. Save changes.
-
-See also [[AnFake Convention|1.1.-AnFake-Convention]]
-
-Back to [[Getting Started|1.-Getting-Started]]
