@@ -20,7 +20,3 @@
 cd C:\Projects\ModuleA\dev
 anf Build
    ```
-
-See also [[AnFake Convention|1.1.-AnFake-Convention]]
-
-Back to [[Getting Started|1.-Getting-Started]]
