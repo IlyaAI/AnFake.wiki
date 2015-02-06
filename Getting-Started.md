@@ -1,6 +1,6 @@
 The primary goal of AnFake project is to provide alternative to Microsoft 'Build Process Template' therefore all following manual will be focused on AnFake + Microsoft Team Foundation usage scenario.
 
-To make life simpler AnFake involves convention based approach. So before you continue reading you should take acquaintance with [[AnFake expectations|AnFake Convention]].
+To make life simpler AnFake involves convention based approach. So before you continue reading you should take acquaintance with [[AnFake Convention]].
  
 Then pick an appropriate use-case:
 
