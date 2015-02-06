@@ -1,3 +1,5 @@
+_NOTE._ Convention described below IS NOT a requirement. If you follow it then AnFake will be able to evaluate the most parameters automatically otherwise you will need to provide values explicitly.
+
 ### Source Control Structure ###
 AnFake supposes you TFS source control organized with a following way:
 ```
@@ -27,8 +29,6 @@ $/Infrastructure
         /current
 ```
 "Infrastructure/Settings" intended for configuration/settings files related to whole build infrastructure but not particular product/module. The examples of infrastructure settings are: URL of internal NuGet package server; NuGet access key for package publishing; DB connection string for report publishing and so on.
-
-Of course, names might differ but structure is important.
 
 ### Local Structure ###
 Products and modules are supposed to be checked out locally as:
@@ -87,5 +87,3 @@ __A__. Let you have product with a 5 components and each component has at least 
 Now lets imagine you have migrated DB to another host server then you need to update connection string in 10 places...
 
 With AnFake approach you should update just a single file AnFake.settings.json and all following builds will use new DB server.
-
-[[Back To Getting Started|1.-Getting-Started]]
