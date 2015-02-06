@@ -33,7 +33,7 @@ You can run build either locally...
 
 * build.fsx is under version control and will be branched with a solution (this is especially important when build steps changes from branch to branch);
 * it's possible to test build locally before commit;
-* for most developers it is easier to edit script (in usual editor with IntelliSense working (!)) instead of build process template.
+* for most developers it is easier to edit script (in usual editor with IntelliSense working!) instead of build process template.
  
 ## Further Reading
 
