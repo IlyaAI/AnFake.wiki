@@ -26,7 +26,3 @@
 See also: 
 
 * [[Managing TFS workspaces with AnFake|1.6.-Managing-TFS-workspaces-with-AnFake]]
-* [[AnFake Convention|1.1.-AnFake-Convention]]
-
-Back to
- * [[Getting Started|1.-Getting-Started]]
