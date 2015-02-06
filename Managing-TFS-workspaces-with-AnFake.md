@@ -29,3 +29,9 @@ AnFake supports the following TFS helper commands:
 3. __anf-tf SyncLocal <.workspace-local-path>__
 
    Updates your workspace according to current local '.workspace' file and gets latest version of items from source control.
+
+If you followed [[Setup AnFake as external tool in Visual Studio]] instructions then you can run these commands just from Visual Studio.
+
+1. To checkout workspace copy to clipboard TFS path and pick 'TOOLS' > 'AnFake Checkout Workspace', check offered by AnFake local path and workspace name and press Enter to confirm.
+1. To update mappings using '.workspace' file from source control open '.workspace' from your solution in Visual Studio and pick 'TOOLS' > 'AnFake Sync Workspace'.
+1. To update mappings using your local '.workspace' file open '.workspace' from your solution in Visual Studio and pick 'TOOLS' > 'AnFake SyncLocal Workspace'.
