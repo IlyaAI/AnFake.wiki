@@ -1,7 +1,7 @@
 1. Install AnFake (if you didn't do this yet)
    
-   1. `nuget install AnFake -OutputDirectory C:\Projects -ExcludeVersion`
-   1. [[Setup AnFake as external tool in Visual Studio|1.5.-Setup-AnFake-as-external-tool-in-Visual-Studio]]
+   1. TODO: unzip from here
+   1. [[Setup AnFake as external tool in Visual Studio]]
 
 2. Prepare product/module for AnFake usage
 
@@ -35,10 +35,10 @@ C:\Projects\ModuleA\dev>anf Build
 
    3. Pick 'Process' in left pane, then click 'Show details' in 'Build process template' section.
 
-   4. From 'Build process file' combo box select 'AnFakeTemplate.xaml'.
+   4. From 'Build process file' combo box select 'AnFakeTemplate.v1.xaml'.
 
-      If do this for a _first time_ then you need to click 'New' button and enter '$/TeamProject/BuildProcessTemplates/AnFakeTemplate.xaml' into 'Version control path' field, then click 'OK'. After that AnFakeTemplate.xaml appears in combo box.
+      If do this for a _first time_ then you need to click 'New' button and enter '$/TeamProject/BuildProcessTemplates/AnFakeTemplate.v1.xaml' into 'Version control path' field, then click 'OK'. After that AnFakeTemplate.v1.xaml appears in combo box.
 
-   5. Fill out other desired build definition parameters as you do normally.
+   5. Fill out other desired build definition parameters (drop folder, agent tags, cleaning option and logging verbosity) as you do normally.
 
    6. Save changes.
