@@ -14,9 +14,9 @@
 
       Pending changes should include:
 
-      * [+] $/TeamProject/BuildProcessTemplates/AnFakeTemplate.xaml
-      * [+] $/TeamProject/BuildProcessTemplates/CustomActivities/AnFake.Integration.Tfs2012.dll
+      * [+] $/TeamProject/BuildProcessTemplates/AnFakeTemplate.v1.xaml
+      * [+] $/TeamProject/BuildProcessTemplates/CustomActivities/AnFake.Integration.Tfs2012.v1.dll
 
       After successful check-in you might remove this workspace and appropriate local folder.
 
-3. [[Start using AnFake in your product/module|1.4.-I-need-to-start-using-AnFake-in-my-module]]
+3. [[Start using AnFake in your solution|Start-using-AnFake-in-solution]]
