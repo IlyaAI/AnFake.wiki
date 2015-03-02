@@ -1,6 +1,6 @@
 1. Install AnFake (if you didn't do this yet)
    
-   1. TODO: unzip from here
+   1. Download and unzip AnFake from [here](/IlyaAI/AnFake/blob/assets/Deliverables/AnFake-1.0.3.zip)
    1. [[Setup AnFake as external tool in Visual Studio]]
 
 2. Check-out module/product
