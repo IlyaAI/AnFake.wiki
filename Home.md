@@ -23,11 +23,11 @@ The build.fsx defines build steps:
 
 You can run build either locally...
 
-![AnFake Local Run](assets/Images/ConsoleSample.png)
+![AnFake Local Run](https://github.com/IlyaAI/AnFake/blob/assets/Images/ConsoleSample.png)
 
 ...or on Team Build server
 
-// TODO: insert TFS screenshot
+![AnFake Team Build Run](https://github.com/IlyaAI/AnFake/blob/assets/Images/TeamBuildSample.png)
 
 ### Benefits
 
