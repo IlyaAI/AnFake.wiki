@@ -17,8 +17,41 @@ Lets look at a Demo solution:
 ```
 
 The build.fsx defines build steps:
-```
-// TODO: insert example here
+```fsharp
+Tfs.PlugIn()
+
+let out = ~~".out"
+let productOut = out / "product"
+let testsOut = out / "tests"
+
+let tests = !!"*/*.Test.csproj"
+let product = 
+    !!"*/*.csproj"
+    - tests
+
+"Clean" => (fun _ ->    
+    let obj = !!!"*/obj"
+    let bin = !!!"*/bin"
+
+    Folders.Clean obj
+    Folders.Clean bin
+    Folders.Clean out
+)
+
+"Compile" => (fun _ ->
+    MsBuild.BuildRelease(product, productOut)
+
+    MsBuild.BuildRelease(tests, testsOut)
+)
+
+"Test.Unit" => (fun _ -> 
+    VsTest.Run(
+        testsOut % "*.Test.dll")
+)
+
+"Test" <== ["Test.Unit"]
+
+"Build" <== ["Compile"; "Test"]
 ```
 
 You can run build either locally...
