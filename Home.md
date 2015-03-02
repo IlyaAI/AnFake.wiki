@@ -23,7 +23,7 @@ The build.fsx defines build steps:
 
 You can run build either locally...
 
-// TODO: insert console screenshot
+![AnFake Local Run](assets/Images/ConsoleSample.png)
 
 ...or on Team Build server
 
