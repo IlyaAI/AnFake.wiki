@@ -1,4 +1,4 @@
-1. TODO: unzip from here
+1. Download and unzip AnFake from [here](/IlyaAI/AnFake/blob/assets/Deliverables/AnFake-1.0.3.zip)
 
 2. Check-in AnFakeTemplate.xaml
 
