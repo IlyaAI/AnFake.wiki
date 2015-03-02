@@ -56,6 +56,10 @@ let product =
 
 You can run build either locally...
 
+```
+\Projects\Demo\dev> anf Clean Compile
+```
+
 ![AnFake Local Run](https://github.com/IlyaAI/AnFake/blob/assets/Images/ConsoleSample.png)
 
 ...or on Team Build server
