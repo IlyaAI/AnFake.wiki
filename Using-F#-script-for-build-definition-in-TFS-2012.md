@@ -102,7 +102,7 @@ Of course, AnFake is built by itself – take a look on real-life example of [bu
 
 To run ‘build.fsx’ in Team Build AnFake provides special build process template ‘AnFakeTemplate.xaml’ which downloads sources then invokes AnFake.exe which runs script. Below the simple example of build summary report in Team Build:
 
-![AnFake Team Build Run](IlyaAI/AnFake/blob/assets/Images/TeamBuildSample.png)
+![AnFake Team Build Run](/IlyaAI/AnFake/blob/assets/Images/TeamBuildSample.png)
 
 Now all customizations are made in script file and tracked by source control which makes build definitions much more maintainable. Right now we are actively using AnFake in our build environment and I think it might be useful for other teams who work with TFS. If you’ve read to the end, please spend one minute more and answer just a couple of [questions](). This helps me to estimate interest to such tool. 
 
