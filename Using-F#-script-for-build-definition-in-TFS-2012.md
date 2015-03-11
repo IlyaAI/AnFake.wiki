@@ -36,7 +36,7 @@ A bit more complex example which looks up a last good build, takes its output, r
 let out = ~~".out"
 let binOut = out / "bin"
 
-// declaring data contract fro performance report
+// declaring data contract for performance report
 [<DataContract>]
 type PerformanceReport () =
     [<DataMember>] member val ChangesetId: int = 0 with get, set
@@ -99,9 +99,10 @@ type PerformanceReport () =
 )
 ```
 Of course, AnFake is built by itself – take a look on real-life example of [build.fsx](/IlyaAI/AnFake/blob/master/build.fsx)
-To run ‘build.fsx’ in Team Build AnFake provides special build process template ‘AnFakeTemplate.xaml’ which downloads sources then delegates to AnFake runtime.
 
-<screen shot of TFS build report>
+To run ‘build.fsx’ in Team Build AnFake provides special build process template ‘AnFakeTemplate.xaml’ which downloads sources then invokes AnFake.exe which runs script. Below the simple example of build summary report in Team Build:
+
+![AnFake Team Build Run](IlyaAI/AnFake/blob/assets/Images/TeamBuildSample.png)
 
 Now all customizations are made in script file and tracked by source control which makes build definitions much more maintainable. Right now we are actively using AnFake in our build environment and I think it might be useful for other teams who work with TFS. If you’ve read to the end, please spend one minute more and answer just a couple of [questions](). This helps me to estimate interest to such tool. 
 
