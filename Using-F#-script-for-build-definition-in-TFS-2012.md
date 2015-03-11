@@ -18,7 +18,7 @@ let product =
     !!"*/*.csproj"
     - tests                      // - operator excludes files from FileSet
 
-// define target 'Compile'
+// defining target 'Compile'
 "Compile" => (fun _ ->
     MsBuild.BuildRelease(product, productOut) // run MSBuild for product projects
     MsBuild.BuildRelease(tests, testsOut)     // run MSBuild for test projects
