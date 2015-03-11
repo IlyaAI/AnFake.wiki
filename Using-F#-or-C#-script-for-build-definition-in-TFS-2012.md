@@ -1,10 +1,10 @@
-## Intro
+### Intro
 
 A several months ago I faced with necessity to customize build process in Team Build. Microsoft offers visual workflow designer for this purpose. IMHO this is the worst way from all which I can imagine! As for developer it’s much much easier for me to work with some kind of script and I started looking for such alternative. 
 
 [FAKE](http://fsharp.github.io/FAKE) (F# Make) looked very promising. Unfortunately FAKE didn’t provide TFS integration out of box. I tried to extend it and encountered some conceptual problems (you could read more details [[here|Prehistory]]). But idea itself was great and I decided to write my own implementation – AnFake (Another F# Make).
 
-## Using AnFake
+### Using AnFake
 
 First we should [[set-up AnFake|Getting-Started]] (installation a bit tricky now but I’m planning to improve this aspect).
 
