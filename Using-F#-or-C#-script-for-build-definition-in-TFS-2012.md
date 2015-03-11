@@ -1,8 +1,4 @@
-A several months ago I faced with necessity to customize build process in Team Build. Microsoft offers visual workflow designer for this purpose. 
-
-<workflow screen shot>
-
-IMHO this is the worst way from all which I can imagine! As for developer it’s much much easier for me to work with some kind of script and I started looking for such alternative. 
+A several months ago I faced with necessity to customize build process in Team Build. Microsoft offers visual workflow designer for this purpose. IMHO this is the worst way from all which I can imagine! As for developer it’s much much easier for me to work with some kind of script and I started looking for such alternative. 
 
 [FAKE](http://fsharp.github.io/FAKE) (F# Make) looked very promising. Unfortunately FAKE didn’t provide TFS integration out of box. I tried to extend it and encountered some conceptual problems (you could read more details [[here|Prehistory]]). But idea itself was great and I decided to write my own implementation – AnFake (Another F# Make).
 
@@ -104,6 +100,8 @@ To run ‘build.fsx’ in Team Build AnFake provides special build process templ
 
 ![AnFake Team Build Run](/IlyaAI/AnFake/blob/assets/Images/TeamBuildSample.png)
 
-Now all customizations are made in script file and tracked by source control which makes build definitions much more maintainable. Right now we are actively using AnFake in our build environment and I think it might be useful for other teams who work with TFS. If you’ve read to the end, please spend one minute more and answer just a couple of [questions](). This helps me to estimate interest to such tool. 
+With AnFake all customization are made in script file tracked by source control which makes build definitions much more maintainable. 
+
+Right now we are actively using AnFake in our build environment and I think it might be useful for other teams who work with TFS. If you’ve read to the end, please spend one minute more and answer just a couple of [questions](http://goo.gl/forms/1C7JWqv0mH). This helps me to estimate interest to such tool. 
 
 Thank you.
