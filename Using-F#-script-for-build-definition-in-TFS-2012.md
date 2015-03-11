@@ -10,7 +10,26 @@ First we should [[set-up AnFake|Getting-Started]] (installation a bit tricky now
 
 Then we could define build steps using F# script (actually, C# also supported but has a little more verbose syntax). Below the trivial example which compiles and runs unit-tests:
 ```fsharp
-// example here
+let out = ~~".out"               // ~~ operator converts string to FileSystemPath object
+let productOut = out / "product" // FileSystemPath objects can be combined with operator /
+let testsOut = out / "tests"
+let tests = !!"*/*.Test.csproj"  // !! operator creates FileSet object from wildcarded path
+let product = 
+    !!"*/*.csproj"
+    - tests                      // - operator excludes files from FileSet
+
+// define target 'Compile'
+"Compile" => (fun _ ->
+    MsBuild.BuildRelease(product, productOut) // run MSBuild for product projects
+    MsBuild.BuildRelease(tests, testsOut)     // run MSBuild for test projects
+)
+
+"Test" => (fun _ -> 
+    // run VSTest.Console on all *.Test.dll files from testsOut folder
+    VsTest.Run(testsOut % "*.Test.dll")
+)
+
+"Build" <== ["Compile"; "Test"]     // 'Build' consists of 'Compile' and 'Test'
 ```
 A bit more complex example which looks up a last good build, takes its output, runs performance test, puts result into database, calculate statistical threshold on the basis of last 5 measurements and checks new result against this threshold:
 ```fsharp
