@@ -100,11 +100,11 @@ type PerformanceReport () =
 ```
 Of course, AnFake is built by itself – take a look on real-life example of [build.fsx](/IlyaAI/AnFake/blob/master/build.fsx) or [build.csx](/IlyaAI/AnFake/blob/master/build.csx)
 
-To run ‘build.fsx’ in Team Build AnFake provides special build process template ‘AnFakeTemplate.xaml’ which downloads sources then invokes AnFake.exe which runs script. Below the simple example of build summary report in Team Build:
+To run ‘build.fsx’ in Team Build AnFake provides special build process template ‘AnFakeTemplate.xaml’ which downloads sources from version control then invokes AnFake.exe which runs script. Below the simple example of build summary report in Team Build:
 
 ![AnFake Team Build Run](/IlyaAI/AnFake/blob/assets/Images/TeamBuildSample.png)
 
-With AnFake all customization are made in script file tracked by source control which makes build definitions much more maintainable. 
+With AnFake all customization are made in script file tracked by version control which makes build definitions much more maintainable. 
 
 Right now we are actively using AnFake in our build environment and I think it might be useful for other teams who work with TFS. If you’ve read to the end, please spend one minute more and answer just a couple of [questions](http://goo.gl/forms/1C7JWqv0mH). This helps me to estimate interest to such tool. 
 
