@@ -6,7 +6,7 @@ A several months ago I faced with necessity to customize build process in Team B
 
 ### Using AnFake
 
-First we should [[set-up AnFake|Getting-Started]] (installation a bit tricky now but I’m planning to improve this aspect).
+First we should [[set-up AnFake|Getting-Started]].
 
 Then we could define build steps using F# script (actually, C# also supported but has a little more verbose syntax). Below the trivial example which compiles and runs unit-tests:
 ```fsharp
