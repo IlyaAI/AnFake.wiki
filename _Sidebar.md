@@ -13,4 +13,4 @@
 
 ## Blog
 
-* Mar, 27 [[Using F# or C# script for build definition in TFS 2012]]
+* \[Mar, 27 2015\] [[Using F# or C# script for build definition in TFS 2012]]
