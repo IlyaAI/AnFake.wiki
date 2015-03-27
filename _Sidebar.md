@@ -11,6 +11,6 @@
 
 ## [[Features]]
 
-## [[Blog]]
+## Blog
 
-* [[A]]
+* [[Using F# or C# script for build definition in TFS 2012]]
