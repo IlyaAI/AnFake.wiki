@@ -4,8 +4,7 @@ AnFake stores TFS workspace mappings in a special file called '.workspace'. Here
 # AnFake Workspace Definition File
 # Mapping '<project-root>: <local-root>' always added automatically
 
-$/Infrastructure/AnFake/0.9: .AnFake
-$/Infrastructure/AnFake/0.9/anf.cmd: anf.cmd
+$/Infrastructure/NuGet/2.8: .NuGet
 $/Infrastructure/Settings/current/AnFake.settings.json: AnFake.settings.json
 ```
 
@@ -20,18 +19,20 @@ AnFake supports the following TFS helper commands:
 
 1. __anf-tf Checkout [\<server-path\>] [\<local-path\> [\<workspace-name\>]]__
    
-   Creates workspace from '.workspace' file and downloads all items.
+   Creates workspace from '.workspace' file and downloads all items. 
 
-2. __anf-tf Sync <.workspace-local-path>__
+   If \<server-path\> is omitted AnFake tries to get path from clipboard. If \<local-path\> and/or \<workspace-name\> are omitted then AnFake evaluates them on convention basis.
 
-   Updates your workspace according to last version of '.workspace' file from source control and gets latest version of items.
+2. __anf-tf GetLatest [\<.workspace-local-path\>]__
 
-3. __anf-tf SyncLocal <.workspace-local-path>__
+   First, downloads the latest version of '.workspace' from source control merging local non-committed changes if any. Then updates your workspace according to '.workspace' file and gets latest version of all items. 
 
-   Updates your workspace according to current local '.workspace' file and gets latest version of items from source control.
+   If \<.workspace-local-path\> is omitted then current directory is used.
 
-If you followed [[Setup AnFake as external tool in Visual Studio]] instructions then you can run these commands just from Visual Studio.
+3. __anf-tf GetSpecific \<version-spec\> [\<.workspace-local-path\>]__
 
-1. To checkout workspace copy to clipboard TFS path and pick 'TOOLS' > 'AnFake Checkout Workspace', check offered by AnFake local path and workspace name and press Enter to confirm.
-1. To update mappings using '.workspace' file from source control open '.workspace' in your solution and pick 'TOOLS' > 'AnFake Sync Workspace'.
-1. To update mappings using your local '.workspace' file open '.workspace' in your solution and pick 'TOOLS' > 'AnFake SyncLocal Workspace'.
+   First, downloads the specific version of '.workspace' from source control merging local non-committed changes if any. Then updates your workspace according to '.workspace' file and gets specified version of all items. 
+
+   The \<version-spec\> is TFS-style version specification, e.g. C10000. If \<.workspace-local-path\> is omitted then current directory is used.
+
+You can run these commands from Visual Studio TOOLS menu.
