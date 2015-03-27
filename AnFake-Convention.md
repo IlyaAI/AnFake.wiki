@@ -23,8 +23,6 @@ $/TeamProject
 $/Infrastructure
     /NuGet
         /2.8
-    /AnFake
-        /0.9
     /Settings
         /current
 ```
@@ -46,15 +44,15 @@ As you can see there is no local "releases" and "features" sub-folders. This is 
 Take a closer look at local "C:\Projects\ModuleA\dev":
 ```
 \dev
-    \.AnFake
-        AnFake.exe
-        ...
     \.NuGet
         NuGet.exe
+        packages.config
         ...
     \ModuleA.Component1
         ModuleA.Component1.csproj
         ...
+    \packages
+        \AnFake.1.0.4         
     .workspace
     AnFake.settings.json
     build.fsx
@@ -63,7 +61,6 @@ Take a closer look at local "C:\Projects\ModuleA\dev":
 Really, it is assembled from several source control folders with a help of TFS mappings:
 ```
 $/TeamProject/ProductA/ModuleA/dev: \Projects\ModuleA\dev
-$/Infrastructure/AnFake/0.9: \Projects\ModuleA\dev\.AnFake
 $/Infrastructure/Settings/current/AnFake.settings.json: \Projects\ModuleA\dev\AnFake.settings.json
 $/Infrastructure/NuGet/2.8: \Projects\ModuleA\dev\.NuGet
 ```
@@ -74,12 +71,6 @@ The "AnFake.settings.json": is an infrastructure settings file as described abov
 NuGet doesn't matter for AnFake functionality and provided here just for example.
 
 ### FAQs ###
-__Q__. Why AnFake binaries in source control?
-
-__A__. The main reason is to achieve "check-out and build" (i.e. without needs to install something on build agents).
-
-Actually this works on local machine too - if you set-up TFS workspace as described above manually then you need not any additional steps to build product/module with AnFake. Nevertheless AnFake provides more convenient way for managing TFS workspaces and so it's recommended to install AnFake locally.
-
 __Q__. Why special location for infrastructure settings?
 
 __A__. Let you have product with a 5 components and each component has at least 2 branches. If you hard-coded, for example, connection string directly in build.fsx then you have 10 occurrences of this string in 10 different locations.
