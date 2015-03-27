@@ -10,3 +10,7 @@
 ## [[Project Goals]]
 
 ## [[Features]]
+
+## [[Blog]]
+
+* [[A]]
