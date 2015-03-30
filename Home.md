@@ -74,4 +74,4 @@ You can run build either locally...
 * it's significantly easy to debug local script than build workflow on remote machine.
  
 
-[[Getting Started]]
+### [[Getting Started]]
