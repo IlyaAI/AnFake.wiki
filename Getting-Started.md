@@ -62,3 +62,5 @@ AnFakeTemplate creates workspace using mappings from '.workspace' file and gets 
 ### See Also
 
 [[AnFake Convention]]
+
+[[Managing TFS workspaces with AnFake]]
