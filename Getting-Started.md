@@ -6,7 +6,7 @@
 PM> Install-Package AnFake
    ```
 
-2. ...and run AnFake build (via Package Manager Console or any other command line console):
+2. ...and run AnFake build via Package Manager Console (or any other command line console):
 
    ```
 PM> .\anf.cmd Build
@@ -18,14 +18,12 @@ If you want to use AnFake just for local builds the steps above are enough. But 
 
 ## Team Build Usage
 
-To enable TFS integration the following steps are necessary.
+To enable TFS integration the following additional steps are necessary.
 
-1. Download and unzip AnFake from [here](/IlyaAI/AnFake/blob/assets/Deliverables/AnFake-1.0.4.zip)
+1. Run in Package Manager Console:
 
-2. Run the command
-   
    ```
-vs-setup.cmd Tools BuildTemplate
+PM> .\anf.cmd "[AnFakeExtras]/vs-setup.fsx" "Tools" "BuildTemplate"
    ```
 
    You will be prompted for:
@@ -36,13 +34,14 @@ vs-setup.cmd Tools BuildTemplate
 
    The command does the following:
    
+   1. Copies AnFake binaries to 'AppData\Local\AnFake'.
    1. Adds external tools into Visual Studio (see TOOLS menu).
    1. Creates temporary TFS workspace 'AnFake.BuildTemplate.yyyymmdd.hhmmss' (where yyyymmdd.hhmmss is current date-time).
    1. Downloads $/TeamProject/BuildProcessTemplates from your source control into temporary local folder.
    1. Pends add of AnFakeTemplate.xaml and some support binaries.
    1. Command DOES NOT commit changes. You should do this manually in a regular way (e.g. from Visual Studio).
 
-3. Create build definition based on AnFakeTemplate.xaml
+2. Create build definition based on AnFakeTemplate.xaml
 
    1. In Visual Studio open 'Team Explorer' pick 'Home' > 'Builds' > 'New Build Definition'
 
@@ -59,3 +58,7 @@ vs-setup.cmd Tools BuildTemplate
    6. Save changes.
 
 AnFakeTemplate creates workspace using mappings from '.workspace' file and gets sources. Then it restores solution-level packages, i.e. restores AnFake binaries. Finally, it invokes 'anf.cmd' which in turn calls AnFake.exe from appropriate 'packages' subfolder. All logging/tracing produced by build script is redirected to standard Team Build log in real-time so you can see progress in build detail window within Visual Studio.
+
+### See Also
+
+[[AnFake Convention]]
