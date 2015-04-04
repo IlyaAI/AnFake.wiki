@@ -28,19 +28,25 @@ To enable TFS integration the following additional steps are necessary.
 PM> .\anf.cmd "[AnFakeExtras]/vs-setup.fsx" Tools <local-projects-home>
    ```
 
+   The command:
+
    1. Copies AnFake binaries to 'AppData\Local\AnFake'.
    1. Adds external tools into Visual Studio (see TOOLS menu).
+
+2. Run
 
    ```
 PM> .\anf.cmd "[AnFakeExtras]/vs-setup.fsx" BuildTemplate <team-project-name>
    ```
    
+   The command:
+
    1. Creates temporary TFS workspace 'AnFake.BuildTemplate.yyyymmdd.hhmmss' (where yyyymmdd.hhmmss is current date-time).
    1. Downloads $/TeamProject/BuildProcessTemplates from your source control into temporary local folder.
    1. Pends add of AnFakeTemplate.xaml and some support binaries.
    1. Command DOES NOT commit changes. You should do this manually in a regular way (e.g. from Visual Studio).
 
-2. Create build definition based on AnFakeTemplate.xaml
+3. Create build definition based on AnFakeTemplate.xaml
 
    1. In Visual Studio open 'Team Explorer' pick 'Home' > 'Builds' > 'New Build Definition'
 
