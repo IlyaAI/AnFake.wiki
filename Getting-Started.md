@@ -22,7 +22,7 @@ If you want to use AnFake just for local builds the steps above are enough. But 
 
 To enable TFS integration the following additional steps are necessary.
 
-1. Run in Package Manager Console:
+1. Setup Visual Studio tools:
 
    ```
 PM> .\anf.cmd "[AnFakeExtras]/vs-setup.fsx" Tools <local-projects-home>
@@ -33,7 +33,7 @@ PM> .\anf.cmd "[AnFakeExtras]/vs-setup.fsx" Tools <local-projects-home>
    1. Copies AnFake binaries to 'AppData\Local\AnFake'.
    1. Adds external tools into Visual Studio (see TOOLS menu).
 
-2. Run
+2. Setup TFS build process template:
 
    ```
 PM> .\anf.cmd "[AnFakeExtras]/vs-setup.fsx" BuildTemplate <team-project-name>
