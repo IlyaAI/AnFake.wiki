@@ -23,7 +23,7 @@ let wellknownPath = ~~"[ProgramFiles]/MyApp"
 ```csharp
 var wellknownPath = "[ProgramFiles]/MyApp".AsPath();
 ```
-![ProgramFiles] expanded into wellknown path. For possible values see System.Environment.SpecialFolder.
+[ProgramFiles] expanded into wellknown path. For possible values see System.Environment.SpecialFolder.
 
 ### File Sets
 
@@ -72,7 +72,17 @@ let myFiles = !!"bin/*.exe" + "bin/*.dll" + "plugins/*.dll"
 Files.Copy(myFiles, ~~"target")
 ```
 ```csharp
-var myFiles = "*bin/*.exe".AsFileSet() + "bin/*.dll" + "plugins/*.dll";
+var myFiles = "bin/*.exe".AsFileSet() + "bin/*.dll" + "plugins/*.dll";
 Files.Copy(myFiles, "target".AsPath());
 ```
 Copies all .exe and .dll files from 'bin' folder to 'target/bin' folder and all .dll files from 'plugins' folder to 'target/plugins'.
+
+```fsharp
+let myFiles = ~~"*/bin/Release" % "*.exe" + "*.dll"
+Files.Copy(myFiles, ~~"target")
+```
+```csharp
+var myFiles = "*/bin/Release".AsPath() % *.exe" + "*.dll";
+Files.Copy(myFiles, "target".AsPath());
+```
+Copies all .exe and .dll files from all project's 'bin/Release' folders to 'target' (no sub-folders are created!). Operator % creates file set relative to folder passed as first operand.
