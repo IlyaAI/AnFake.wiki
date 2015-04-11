@@ -70,5 +70,6 @@ AnFakeTemplate creates workspace using mappings from '.workspace' file and gets 
 
 [[Managing TFS workspaces with AnFake]]
 
+[[Quick Reference]]
 
-[![Bitdeli Badge](https://d2weczhvl823v0.cloudfront.net/IlyaAI/anfake/trend.png)](https://bitdeli.com/free "Bitdeli Badge")
+[[Samples]]
