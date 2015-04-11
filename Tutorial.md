@@ -1,4 +1,6 @@
-[File System Path](#FileSystemPaths)
+[File System Path](#file-system-paths)
+
+[File Sets](#file-sets)
 
 ### File System Paths
 
