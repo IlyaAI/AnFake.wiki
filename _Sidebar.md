@@ -7,6 +7,8 @@
 
 ## [[Quick Reference]]
 
+* [[Samples]]
+
 ## [[Prehistory]]
 
 ## [[Project Goals]]
