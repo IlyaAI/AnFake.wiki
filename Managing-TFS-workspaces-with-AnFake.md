@@ -19,7 +19,7 @@ AnFake supports the following TFS helper commands:
 
 1. __anf-tf Checkout [\<server-path\>] [\<local-path\> [\<workspace-name\>]]__
    
-   Creates workspace from '.workspace' file and downloads all items. 
+   Creates workspace from '.workspace' file and downloads all items. When download completed solution-level packages are restored via 'NuGet restore' command (this is necessary to get AnFake binaries of appropriate version).
 
    If \<server-path\> is omitted AnFake tries to get path from clipboard. If \<local-path\> and/or \<workspace-name\> are omitted then AnFake evaluates them on convention basis.
 
