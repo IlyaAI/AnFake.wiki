@@ -5,6 +5,8 @@
 * [[AnFake Convention]]
 * [[Managing TFS workspaces with AnFake]]
 
+## [[Quick Reference]]
+
 ## [[Prehistory]]
 
 ## [[Project Goals]]
